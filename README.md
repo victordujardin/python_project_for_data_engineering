@@ -1,0 +1,1 @@
+This project is part of my learning path in the IBM Engineering course. The goal is to familiarize with python for data engineering.
